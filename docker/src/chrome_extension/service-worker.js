@@ -14,7 +14,7 @@
 importScripts("/wb/workbox-v7.1.0/workbox-sw.js");
 
 importScripts(
-  "/precache-manifest.34a4cc9707284cf794b1d455a7f9922c.js"
+  "/precache-manifest.23eb984e9e368ca3860f36f0951da357.js"
 );
 
 self.addEventListener('message', (event) => {

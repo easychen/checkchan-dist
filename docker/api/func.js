@@ -12,6 +12,11 @@ const { JSDOM } = require("jsdom");
 const spawnAsync = require('@expo/spawn-async');
 const ip = require('ip');
 const {Base64} = require('js-base64');
+const {
+    resolveServerChanUrl,
+    isServerChanAppKey,
+    redactServerChanSecret,
+} = require('./serverchan');
 
 get_data_dir = ()=>
 {
@@ -208,24 +213,28 @@ exports.do_webhook = async( id, url, value, html, link, data ) =>
     }
 }
 
-exports.send_notify = async ( title, desp, sendkey, channel = -1, short = false)  =>
+exports.send_notify = async ( title, desp, sendkey, channel = -1, short = false, fetchImpl = fetch )  =>
 {
     try {
+        const api = resolveServerChanUrl(sendkey);
         const form = new FormData();
-        if( channel >= 0 ) form.append( 'channel',parseInt(channel));
+        if( channel >= 0 && !isServerChanAppKey(sendkey) ) form.append( 'channel',parseInt(channel));
         if( short ) form.append( 'short',short ); 
         form.append( 'title',title ); 
         form.append( 'desp',desp.substring(0,10000) + "\r\n\r\n" + "来自云端@"+ ip.address() ); 
-        const api = String(sendkey).startsWith('sctp') ? `https://${sendkey}.push.ft07.com/send` : `https://sctapi.ftqq.com/${sendkey}.send`
-        const response = await fetch( api, {
+        const response = await fetchImpl( api, {
             method: 'POST', 
             body: form
         }  );
 
         const data = await response.text();
-        return JSON.parse(data)||data;
+        try {
+            return JSON.parse(data) || data;
+        } catch (parseErr) {
+            return data;
+        }
     } catch (error) {
-        console.log("推送微信通知错误",error);
+        console.log("推送通知错误", redactServerChanSecret(error && error.message ? error.message : error, sendkey));
         return false;
     }
 }

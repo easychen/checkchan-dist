@@ -1,20 +1,20 @@
 {
   "files": {
     "main.css": "/static/css/main.d6d007ad.chunk.css",
-    "main.js": "/static/js/main.fde144a2.chunk.js",
+    "main.js": "/static/js/main.2ae053ee.chunk.js",
     "runtime-main.js": "/static/js/runtime-main.17191aad.js",
     "static/css/2.65280f5c.chunk.css": "/static/css/2.65280f5c.chunk.css",
-    "static/js/2.8995d217.chunk.js": "/static/js/2.8995d217.chunk.js",
+    "static/js/2.a6571081.chunk.js": "/static/js/2.a6571081.chunk.js",
     "index.html": "/index.html",
-    "precache-manifest.34a4cc9707284cf794b1d455a7f9922c.js": "/precache-manifest.34a4cc9707284cf794b1d455a7f9922c.js",
+    "precache-manifest.23eb984e9e368ca3860f36f0951da357.js": "/precache-manifest.23eb984e9e368ca3860f36f0951da357.js",
     "service-worker.js": "/service-worker.js",
     "static/media/index.scss": "/static/media/icons-20.cef8cdbb.woff"
   },
   "entrypoints": [
     "static/js/runtime-main.17191aad.js",
     "static/css/2.65280f5c.chunk.css",
-    "static/js/2.8995d217.chunk.js",
+    "static/js/2.a6571081.chunk.js",
     "static/css/main.d6d007ad.chunk.css",
-    "static/js/main.fde144a2.chunk.js"
+    "static/js/main.2ae053ee.chunk.js"
   ]
 }

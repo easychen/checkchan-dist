@@ -28,9 +28,9 @@
 
 ## 最新版本
 
-- 插件·Chrome/Edge：2024.10.05.13.57 [下载](ckc.zip) ([Github下载地址，无需注册](https://github.com/easychen/checkchan-dist/raw/master/ckc.zip))
-- Docker镜像(云端+远程桌面二合一)：2024.10.10.17.20 [Docker Hub](https://hub.docker.com/repository/docker/easychen/checkchan)
-- 文档：2024.10.11.10.14
+- 插件·Chrome/Edge：2026.12.06.11.47 [下载](ckc.zip) ([Github下载地址，无需注册](https://github.com/easychen/checkchan-dist/raw/master/ckc.zip))
+- Docker镜像(云端+远程桌面二合一)：2026.12.06.11.49 [Docker Hub](https://hub.docker.com/repository/docker/easychen/checkchan)
+- 文档：2026.12.06.11.53
 - 更新日志：[GitHub](https://github.com/easychen/checkchan-dist/commits/main)
 - 生态：RSSHub浏览器插件整合版（[源码](https://github.com/easychen/RSSHub-Radar-with-checkchan) | [下载](https://github.com/easychen/RSSHub-Radar-with-checkchan/releases/download/main/1.7.0.with-checkchan.zip)）
 
@@ -122,11 +122,12 @@ Check酱的原理是，通过浏览器插件后台打开网页进行监测，从
 
 ![](image/20220521224002.png)  
 
-在添加和修改监测点时，填入Sendkey即可将消息推送到Server酱。
+在添加和修改监测点时，填入 SendKey 即可将消息推送到 Server酱（自动识别 Server酱 Max `scx-...`、Server酱³ `sctp...` 与 Server酱·Turbo `SCT...`）。
 
 ##### 如何获得 SendKey
 
-登录[Server酱官网](https://sct.ftqq.com)，进入「[Key&API](https://sct.ftqq.com/sendkey)」，点击「复制」按钮即可。
+- **Server酱 Max（自有 App）**：登录 [Server酱 Max 控制台](https://max.ft07.com) 获取 `scx-` 前缀 SendKey（详见 [官方文档](https://doc.max.ft07.com/)）。
+- **Server酱·Turbo（微信及第三方通道）**：登录 [Server酱官网](https://sct.ftqq.com)，进入「[Key&API](https://sct.ftqq.com/sendkey)」，点击「复制」按钮即可。
 
 ![](image/20220521224512.png)  
 

@@ -122,11 +122,12 @@ Check酱的原理是，通过浏览器插件后台打开网页进行监测，从
 
 ![](image/20220521224002.png)  
 
-在添加和修改监测点时，填入Sendkey即可将消息推送到Server酱。
+在添加和修改监测点时，填入 SendKey 即可将消息推送到 Server酱（自动识别 Server酱 Max `scx-...`、Server酱³ `sctp...` 与 Server酱·Turbo `SCT...`）。
 
 ##### 如何获得 SendKey
 
-登录[Server酱官网](https://sct.ftqq.com)，进入「[Key&API](https://sct.ftqq.com/sendkey)」，点击「复制」按钮即可。
+- **Server酱 Max（自有 App）**：登录 [Server酱 Max 控制台](https://max.ft07.com) 获取 `scx-` 前缀 SendKey（详见 [官方文档](https://doc.max.ft07.com/)）。
+- **Server酱·Turbo（微信及第三方通道）**：登录 [Server酱官网](https://sct.ftqq.com)，进入「[Key&API](https://sct.ftqq.com/sendkey)」，点击「复制」按钮即可。
 
 ![](image/20220521224512.png)  
 
